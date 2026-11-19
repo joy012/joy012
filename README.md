@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zahidulislamjoy.pages.dev/"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://zahid-joy.pages.dev/"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/zahidulislamjoy/"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
   <a href="mailto:joy.buet.012@gmail.com"><img src="assets/badges/email.svg" alt="Email"/></a>
 </p>
