@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zahid-joy.pages.dev/"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://mdjoy.me"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/zahidulislamjoy/"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
   <a href="mailto:joy.buet.012@gmail.com"><img src="assets/badges/email.svg" alt="Email"/></a>
 </p>
@@ -15,7 +15,7 @@
 ## About me
 
 - 🏢 Senior Software Engineer at **[Tixio](https://tixio.io)** and **[Vadio](https://vadio.no/en)**, both remote from Norway
-- ⚡ 5+ years shipping production SaaS used daily by teams worldwide
+- ⚡ 6+ years shipping production SaaS used daily by teams worldwide
 - 🛠️ Crafting high-performance SaaS products for web, mobile and desktop
 - 🌱 Currently exploring RAG pipelines, AI agents and DevOps
 - 🎓 B.Sc. in Industrial and Production Engineering, BUET
